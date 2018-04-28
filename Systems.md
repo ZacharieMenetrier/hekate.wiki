@@ -19,3 +19,13 @@ Entities are made of **components**. For example, `position = {x = 4, y = 9}` is
 
 ## Abilities
 **Abilities** will be **Components**. They are the only allowed way to influence the gamestate : an entity must use an Ability to do so.
+
+# Ancilliary systems
+
+## Dialog
+Dialog will be integrated in the gameplay and can call Abilities.
+
+A custom file standard will be implemented.
+
+## Campaign
+A graph-based system to link together arena/maps.
