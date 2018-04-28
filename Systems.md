@@ -1,1 +1,21 @@
-test
+The system is organized around a shared map/area upon which gameplay happens.
+
+
+
+# Local map
+The local map is composed of a **tilemap** and a list of **entities** occupying it.
+
+## Gamestate
+The local map maintains a Gamestate, containing the aforementioned tilemap and list of entities, but also the list of all actions performed in the last turn.
+
+## Drawing
+The drawing system is completely independant from gameplay and cannot influence it. It can re-create the events of the last turn by reading the Gamestate.
+
+
+# Entity system
+Entities are made of **components**. For example, `position = {x = 4, y = 9}` is a component and will be an element of the entity table.
+
+**Systems** will then iterate over the entities and apply only to the entities with the correct components. For example, removing the `move` component from an entity will make it immobile.
+
+## Abilities
+**Abilities** will be **Components**. They are the only allowed way to influence the gamestate : an entity must use an Ability to do so.
