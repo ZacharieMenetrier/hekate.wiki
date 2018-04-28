@@ -11,6 +11,14 @@ The local map maintains a Gamestate, containing the aforementioned tilemap and l
 ## Drawing
 The drawing system is completely independant from gameplay and cannot influence it. It can re-create the events of the last turn by reading the Gamestate.
 
+## Tactical
+Tactical mode makes the main turn-based gameplay loop slow down to individual actions. Each character in an intiative queue can perform one action before ceding the initiative.
+
+### Combos
+A goal of the system is to have potential interactions, such as fire burning oil.
+
+
+
 
 # Entity system
 Entities are made of **components**. For example, `position = {x = 4, y = 9}` is a component and will be an element of the entity table.
