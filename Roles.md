@@ -6,11 +6,12 @@ Obviously, this is not rigid, and many systems (especially relative to the main 
 
 System       | Contributor | Description
 -------------|-------------|--------------------------------------------------------------------
-| foo        | bar         |
-| baz        | qux         |
-| quux       | quuz        |
+| Tilemap        | Zach         |
+| Entities (implementation)        | Zach? Quentin?         |
+| Tactical       | Quentin        |
+| Abilities       | Quentin        |
 
-# Can be slotted at will on the map
+# Ancilliary systems
 
 System       | Contributor | Description
 -------------|-------------|--------------------------------------------------------------------
