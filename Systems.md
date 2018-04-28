@@ -21,6 +21,7 @@ Entities are made of **components**. For example, `position = {x = 4, y = 9}` is
 **Abilities** will be **Components**. They are the only allowed way to influence the gamestate : an entity must use an Ability to do so.
 
 # Ancilliary systems
+"Ancilliary" means thoses systems have weak reliance on the main gameplay map and can be worked on somewhat independently.
 
 ## Dialog
 Dialog will be integrated in the gameplay and can call Abilities.
