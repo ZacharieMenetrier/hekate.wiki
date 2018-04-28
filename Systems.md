@@ -1,4 +1,4 @@
-The system is organized around a shared map/area upon which gameplay happens.
+The system is organized around a shared map/area upon which gameplay happens. In diegetic terms, each map is a "scene".
 
 
 
