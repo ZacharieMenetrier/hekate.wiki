@@ -10,4 +10,5 @@ Each ability has a visualizer that will return a list of visual functions, takin
 
 Then, the main visualizer will execute these functions with the appropriate graphical proxies as arguments.
 
+## Turn
 The main visualizer takes as input a list of all actions of this turn and will draw them one after the other.
