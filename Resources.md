@@ -10,7 +10,7 @@ http://sheepolution.com/learn/book/contents
 
 ## Lua
 
-http://tylerneylon.com/a/learn-lua/
+A useful lua cheat-sheet : http://tylerneylon.com/a/learn-lua/
 
 https://www.lua.org/manual/5.3/
 
