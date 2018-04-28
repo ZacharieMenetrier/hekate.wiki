@@ -25,6 +25,6 @@ http://lua.space/gamedev/using-tiled-maps-in-love
 https://github.com/cluke009/LOVE2D-RPG-Construction-Kit
 
 
-## IDE
+# IDE
 
 **Atom package :** https://atom.io/packages/love-atom
