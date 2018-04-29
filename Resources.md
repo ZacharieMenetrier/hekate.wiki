@@ -28,3 +28,7 @@ https://github.com/cluke009/LOVE2D-RPG-Construction-Kit
 # IDE
 
 **Atom package :** https://atom.io/packages/love-atom
+
+# Graphics
+
+Pixel art : https://github.com/aseprite/aseprite ; *legally free if you compile it yourself.*
