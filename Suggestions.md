@@ -42,3 +42,25 @@ by ChienBleu
 Each entity has a 3 or 5 phase turn to allow for actions to occur before others (priority) such as panic or poison.
 
 Pour l'IA, alors il faut que les entités non-IA soient "rattachées" à l'IA. Chacune a un composant "je reçois mes ordres de" qui va solliciter l'IA (ou un chef) ou le joueur pour ses instructions
+
+
+Quentin : Le controller est un middle man qui permet à des systèmes non-entité d'influer sur le gamestate, de vérifier chaque action et de gérer l'action queue, et enfin de visualiser facilement en appelant les visualiseurs lui-même.
+En gros le controller est une higher order function
+
+
+Zach : les entités ne sont pas des NPC, elles ont des fonctions qui peuvent être appelées à des moments arbitraires pour influer sur le gameplay
+
+Quentin : Ah ok donc effectivement tu peux avoir un système sous forme d'entité
+Donc ça me va
+Mais Je sais pas trop comment formuler ça, disons que j'aime bien l'idée d'un wrapper autour de cette queue d'actions qui peut justement comme tu le dis appeler les visualiseurs et éventuellement (pour évolution) faire un contrôle sur les actions appelées. Pour moi c'est ça un controller.
+
+AU FINAL :
+Controller : ce sera jsute un module qui regarde passer les actions et qui appelle les entités et qui éveneuellement enregistre les actions lui mêmes
+
+en fait même le module controller devrait avoir pour unique objectif d'appeler les callbacks des entités ce serait pas mal
+quand c'est leur  tour, quand une action est prise etc
+
+
+Queue d'actions devient queue de visualisation car on ne peut pas demander à une untié de choisir une action tant que les précédents qui pourraient l'influencer ne seront pas exécutées.
+
+Les fonctions de visualisation influent seulement sur les graphical proxies
