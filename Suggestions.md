@@ -27,6 +27,8 @@ Each unit has an independant AI, but it also has a *referent_switch*. When a swi
 
 # New system architecture
 
+Drop the controller system.
+
 by ChienBleu
 - Le programme contient une liste d'entités.
 - Les entités sont appelées à agir les unes après les autres
@@ -35,4 +37,8 @@ by ChienBleu
 - Les fonctions des composants sont déléguées à travers les entités
 - Seuls les fonctions des composants peuvent manipuler les valeurs des composants
 - Les valeurs des composants sont tout ce qui constitue l'état du jeu
-- Certaines fonctions des composants sont des terminateurs, elles arrêtent le tour de l'entité une fois effectuée
+- Certaines fonctions des composants sont des terminateurs, they consume the entity's "action point" so it knows its turn must end
+
+Each entity has a 3 or 5 phase turn to allow for actions to occur before others (priority) such as panic or poison.
+
+Pour l'IA, alors il faut que les entités non-IA soient "rattachées" à l'IA. Chacune a un composant "je reçois mes ordres de" qui va solliciter l'IA (ou un chef) ou le joueur pour ses instructions
