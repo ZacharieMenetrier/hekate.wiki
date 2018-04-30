@@ -2,7 +2,7 @@ To avoid stepping on each other's toes with out *git commits*, please fill in th
 
 Obviously, this is not rigid, and many systems (especially relative to the main gameplay map) will be worked on collaboratively.
 
-Also use the projects board if you want to show what you are currently working on.
+Also use the ![projects board](https://github.com/ChienBleu/hekate/projects) if you want to show what you are currently working on.
 
 # Relative to the main gameplay map
 
