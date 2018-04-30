@@ -24,3 +24,15 @@ When the current initiative is to an unit the AI controls, it will take a decisi
 ## Global AI
 
 Each unit has an independant AI, but it also has a *referent_switch*. When a switch is activated, the unit will no longer use its own AI so as to recieve orders from another AI object. This is useful to implement "leader" behavior with one unit controlling multiple others.
+
+# New system architecture
+
+by ChienBleu
+- Le programme contient une liste d'entités.
+- Les entités sont appelées à agir les unes après les autres
+- Les entités sont constituées de composants
+- Les composants contiennent des valeurs et des fonctions
+- Les fonctions des composants sont déléguées à travers les entités
+- Seuls les fonctions des composants peuvent manipuler les valeurs des composants
+- Les valeurs des composants sont tout ce qui constitue l'état du jeu
+- Certaines fonctions des composants sont des terminateurs, elles arrêtent le tour de l'entité une fois effectuée
