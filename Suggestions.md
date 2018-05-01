@@ -64,3 +64,20 @@ quand c'est leur  tour, quand une action est prise etc
 Queue d'actions devient queue de visualisation car on ne peut pas demander à une untié de choisir une action tant que les précédents qui pourraient l'influencer ne seront pas exécutées.
 
 Les fonctions de visualisation influent seulement sur les graphical proxies
+
+# Probable engine constitution
+- Components hold raw data
+- Entities are lists of componants
+- A cluster is a list of entities
+- A tile is a number
+- A tilemap is a matrix of tiles
+- Worlds hold one cluster and one tilemap
+- The turn pointer points out the current entity in the cluster
+- The save is a world name and a turn pointer
+- The gamestate holds a cluster, a tilemap and the turn pointer
+- The gamestate is responsible for modifying turn pointer
+- Components can be associated with behaviors
+- Behaviors contain functions that may modify the gamestate
+- Behaviors may contain callbacks
+- When a function is called on an entity, all behaviors callbacks are delegated the call
+- When a behavior modify the gamestate it should do it through the controller
