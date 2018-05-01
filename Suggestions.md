@@ -81,3 +81,4 @@ Les fonctions de visualisation influent seulement sur les graphical proxies
 - Behaviors may contain callbacks
 - When a function is called on an entity, all behaviors callbacks are delegated the call
 - When a behavior modify the gamestate it should do it through the controller
+- Components communicate through callbacks by the controller
