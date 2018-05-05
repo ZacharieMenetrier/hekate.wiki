@@ -82,3 +82,6 @@ Les fonctions de visualisation influent seulement sur les graphical proxies
 - When a function is called on an entity, all behaviors callbacks are delegated the call
 - When a behavior modify the gamestate it should do it through the controller
 - Components communicate through callbacks by the controller
+
+## Behaviors 
+ATTENTION : action.lua n’est pas un composant, action.lua est un behavior qui sera appelé par toutes les entités qui ont un composant ‘action’
