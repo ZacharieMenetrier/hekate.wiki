@@ -85,3 +85,5 @@ Les fonctions de visualisation influent seulement sur les graphical proxies
 
 ## Behaviors 
 ATTENTION : action.lua n’est pas un composant, action.lua est un behavior qui sera appelé par toutes les entités qui ont un composant ‘action’
+
+Les composants ne contiennent pas de code. Les composants appellent les behaviors (des fonctions) qui portent le même nom qu'eux.
