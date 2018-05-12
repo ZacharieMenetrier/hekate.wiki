@@ -66,24 +66,14 @@ Queue d'actions devient queue de visualisation car on ne peut pas demander à un
 Les fonctions de visualisation influent seulement sur les graphical proxies
 
 # Probable engine constitution
-- Components hold raw data
-- Entities are lists of componants
-- A cluster is a list of entities
-- A tile is a number
-- A tilemap is a matrix of tiles
-- Worlds hold one cluster and one tilemap
-- The turn pointer points out the current entity in the cluster
-- The save is a world name and a turn pointer
-- The gamestate holds a cluster, a tilemap and the turn pointer
-- The gamestate is responsible for modifying turn pointer
-- Components can be associated with behaviors
-- Behaviors contain functions that may modify the gamestate
-- Behaviors may contain callbacks
-- When a function is called on an entity, all behaviors callbacks are delegated the call
-- When a behavior modify the gamestate it should do it through the controller
-- Components communicate through callbacks by the controller
-
-## Behaviors 
-ATTENTION : action.lua n’est pas un composant, action.lua est un behavior qui sera appelé par toutes les entités qui ont un composant ‘action’
-
-Les composants ne contiennent pas de code. Les composants appellent les behaviors (des fonctions) qui portent le même nom qu'eux.
+- A world contains a tilemap and a list of components
+- A component contains data that **is associated** with functions
+- Components are instances of classes
+- A component is referenced by its entity ID and its name
+- The components can only be called through the controller
+- The controller can make call on the whole world or on a specific entity
+- The world offers some facility to query specific components
+- The world and the resource act like singletons, they are accessible from everywhere
+- The camera is also a singleton that translates the graphics
+- The main program calls "load", "update" and "draw" on all the components
+- The rest is up to the game systems (e.g. turn-based logic)
