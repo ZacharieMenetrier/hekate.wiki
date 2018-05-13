@@ -66,7 +66,7 @@ Queue d'actions devient queue de visualisation car on ne peut pas demander à un
 Les fonctions de visualisation influent seulement sur les graphical proxies
 
 # Probable engine constitution
-- A world contains a tilemap and a list of components
+- A world contains a list of components
 - A component contains data that **is associated** with functions
 - Components are instances of classes
 - A component is referenced by its entity ID and its name
@@ -74,6 +74,5 @@ Les fonctions de visualisation influent seulement sur les graphical proxies
 - The controller can make call on the whole world or on a specific entity
 - The world offers some facility to query specific components
 - The world and the resource act like singletons, they are accessible from everywhere
-- The camera is also a singleton that translates the graphics
 - The main program calls "load", "update" and "draw" on all the components
 - The rest is up to the game systems (e.g. turn-based logic)
