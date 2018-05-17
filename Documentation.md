@@ -24,11 +24,8 @@ Key word:
 --! @return : For methods return
 
 # How to build
-Easiest way is with doxywizard and doxyfile in the doc directory
 
-> doxywizard Doxyfile
+Go to the _**hekate**_ directory and run
 
-Run tab -> Run doxygen
-
-It automatically build in the doc directory
+> doxygen doc/Doxyfile
 
