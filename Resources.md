@@ -29,6 +29,11 @@ https://github.com/cluke009/LOVE2D-RPG-Construction-Kit
 
 **Atom package :** https://atom.io/packages/love-atom
 
+# Documentation
+
+**Doxygen : ** http://www.stack.nl/~dimitri/doxygen/
+** doxygen-lua: ** https://github.com/alecchen/doxygen-lua (Filter for Doxygen)
+
 # Graphics
 
 Pixel art : https://github.com/aseprite/aseprite ; *legally free if you compile it yourself.*
