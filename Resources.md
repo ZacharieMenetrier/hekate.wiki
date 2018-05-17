@@ -31,7 +31,8 @@ https://github.com/cluke009/LOVE2D-RPG-Construction-Kit
 
 # Documentation
 
-**Doxygen : ** http://www.stack.nl/~dimitri/doxygen/
+**Doxygen :** http://www.stack.nl/~dimitri/doxygen/
+
 **doxygen-lua: ** https://github.com/alecchen/doxygen-lua (Filter for Doxygen)
 
 # Graphics
