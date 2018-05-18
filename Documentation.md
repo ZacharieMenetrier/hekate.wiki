@@ -37,7 +37,8 @@ Go to the _**hekate**_ directory and run
 
 In the file **.git/hooks/pre-commit.sample** replace all line after the header comment with:
 
-`doxygen docs/Doxyfile`
-`git add docs/html/\*`
+> doxygen docs/Doxyfile
+
+> git add docs/html/\*
 
 Rename **.git/hooks/pre-commit.sample** to **.git/hooks/pre-commit**
