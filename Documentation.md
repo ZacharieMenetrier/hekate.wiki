@@ -33,3 +33,11 @@ Go to the _**hekate**_ directory and run
 
 > doxygen doc/Doxyfile
 
+# How to automatically build the documentation
+
+In the file **.git/hooks/pre-commit.sample** replace all line after the header comment with:
+
+`doxygen docs/Doxyfile`
+`git add docs/html/\*`
+
+Rename **.git/hooks/pre-commit.sample** to **.git/hooks/pre-commit**
