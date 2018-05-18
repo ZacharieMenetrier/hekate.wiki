@@ -1,3 +1,7 @@
+# Localisation
+Doc on github: https://chienbleu.github.io/hekate
+
+
 # Installation
 
 ## Doxygen
