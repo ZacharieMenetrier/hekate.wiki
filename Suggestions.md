@@ -76,3 +76,8 @@ Les fonctions de visualisation influent seulement sur les graphical proxies
 - The world and the resource act like singletons, they are accessible from everywhere
 - The main program calls "load", "update" and "draw" on all the components
 - The rest is up to the game systems (e.g. turn-based logic)
+
+# Abilities
+
+Each entity can have an "Abilities" component, listing all its known abilities.
+The abilities themselves are code snippets that can be called at will, they are in the resource/abilities directory.
