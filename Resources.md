@@ -37,4 +37,8 @@ https://github.com/cluke009/LOVE2D-RPG-Construction-Kit
 
 # Graphics
 
-Pixel art : https://github.com/aseprite/aseprite ; *legally free if you compile it yourself.*
+Pixel art : https://github.com/aseprite/aseprite ; *legally free if you compile it yourself*, instructions for doing so are in their repository.
+
+## Other graphics
+
+Font maker : http://www.pentacom.jp/pentacom/bitfontmaker2/
