@@ -8,7 +8,7 @@ A component is a class that is called by the game engine and other components. A
 
 # The entity-component couple
 
-Instanced components are identified by two things. The name of the snippet and an entity ID. The key to reference an instance of a component is simply those two strings joint by two underscores (e.g. "bob__health").
+Instanced components are identified by two things. The name of the snippet and an entity ID. The key to reference an instance of a component is simply those two strings attached by two underscores (e.g. "bob__health").
 
 # The world
 
