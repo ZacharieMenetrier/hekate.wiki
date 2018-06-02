@@ -4,41 +4,30 @@ Doc on github: https://chienbleu.github.io/hekate
 
 # Installation
 
-## Doxygen
+## LDoc
 
-> sudo apt-get install doxygen
+First you need to install luarocks.
 
-> sudo apt-get install doxygen-doc
+> sudo apt install luarocks
 
-> sudo apt-get install doxygen-gui
+Then you can install LDoc.
 
-## doxygen-lua
-
+> luarocks install ldoc
 
 # How to comment
 
-The default doxygen mark is '--!'. It can be chnaged by "mark" method.
-
-Key word:
-
---! @brief  : For methods
-
---! @param  : For methods parameter
-
---! @return : For methods return
+--- Summary ends with a period.
+-- Some description, can be over several lines.
+-- @param p1 first parameter
+-- @param p2 second parameter
+-- @return a string value
+-- @see second_fun
+function mod1.first_fun(p1,p2)
+end
 
 # How to build
 
 Go to the _**hekate**_ directory and run
 
-> doxygen doc/Doxyfile
+> ldoc .
 
-# How to automatically build the documentation
-
-In the file **.git/hooks/pre-commit.sample** replace all line after the header comment with:
-
-> doxygen docs/Doxyfile
-
-> git add docs/html/\*
-
-Rename **.git/hooks/pre-commit.sample** to **.git/hooks/pre-commit**
