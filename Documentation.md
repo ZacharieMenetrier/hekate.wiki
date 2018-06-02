@@ -1,9 +1,6 @@
-# Localisation
-Doc on github: https://chienbleu.github.io/hekate
-
-# Contribute
-
 The doc is written with LDoc.
+
+Doc on github: https://chienbleu.github.io/hekate
 
 ## Install
 
