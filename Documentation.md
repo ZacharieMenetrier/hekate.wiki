@@ -1,10 +1,11 @@
 # Localisation
 Doc on github: https://chienbleu.github.io/hekate
 
+# Contribute
 
-# Installation
+The doc is written with LDoc.
 
-## LDoc
+## Install
 
 First you need to install luarocks.
 
@@ -14,7 +15,7 @@ Then you can install LDoc.
 
 > luarocks install ldoc
 
-# How to comment
+## How to comment
 
     --- Summary ends with a period.
     -- Some description, can be over several lines.
@@ -25,7 +26,7 @@ Then you can install LDoc.
     function mod1.first_fun(p1,p2)
     end
 
-# How to build
+## How to build
 
 Go to the _**hekate**_ directory and run
 
